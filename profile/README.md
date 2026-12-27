@@ -19,6 +19,9 @@
 | [`taquito-io/sapling-wasm`](https://github.com/taquito-io/sapling-wasm) | WebAssembly build powering `@taquito/sapling` |
 | [`taquito-io/taquito-test-dapp-vue`](https://github.com/taquito-io/taquito-test-dapp-vue) | Reference Vue dApp for testing Taquito and wallet integrations |
 | [`taquito-io/gotez`](https://github.com/taquito-io/gotez) | Go library for Tezos binary protocol encodings and RPC types |
+| [`taquito-io/goblst`](https://github.com/taquito-io/goblst) | Go bindings for the `blst` BLS12-381 signature library |
+| [`taquito-io/hdw`](https://github.com/taquito-io/hdw) | Go hierarchical deterministic wallet derivation library |
+| [`taquito-io/pretty`](https://github.com/taquito-io/pretty) | Pretty printing for Go values (used by `gotez`) |
 
 ## Why `taquito-io` Exists
 
