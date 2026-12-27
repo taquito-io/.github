@@ -16,7 +16,7 @@
 | :--- | :--- |
 | [`taquito-io/taquito`](https://github.com/taquito-io/taquito) | Core TypeScript monorepo (`@taquito/*` packages, Michelson encoder, local forging, RPC client, signers, wallet adapters, and docs) |
 | [`taquito-io/beacon-sdk-taquito-patches`](https://github.com/taquito-io/beacon-sdk-taquito-patches) | Maintained Beacon SDK fork with security and reliability fixes backing `@taquito/beacon-wallet` |
-| [`taquito-io/beacon-synapse`](https://github.com/taquito-io/beacon-synapse) | Production Matrix Synapse homeserver image and Ed25519 auth modules for Beacon relay nodes (AGPLv3) |
+| [`taquito-io/beacon-synapse`](https://github.com/taquito-io/beacon-synapse) | Matrix Synapse homeserver image and AGPLv3 reference implementation for Beacon (TZIP-10) relay nodes |
 | [`taquito-io/sapling-wasm`](https://github.com/taquito-io/sapling-wasm) | WebAssembly build powering `@taquito/sapling` |
 | [`taquito-io/taquito-test-dapp-vue`](https://github.com/taquito-io/taquito-test-dapp-vue) | Reference Vue dApp for testing Taquito and wallet integrations |
 | [`taquito-io/gotez`](https://github.com/taquito-io/gotez) | Go library for Tezos binary protocol encodings and RPC types |
