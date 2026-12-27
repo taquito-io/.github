@@ -1,4 +1,8 @@
-# Taquito
+<p align="left">
+  <a href="https://taquito.io">
+    <img src="https://raw.githubusercontent.com/taquito-io/.github/main/assets/taquito-logo.png" alt="Taquito" width="280" />
+  </a>
+</p>
 
 **Taquito** (`@taquito/*`) is an independent, open-source TypeScript SDK for building applications on Tezos.
 
